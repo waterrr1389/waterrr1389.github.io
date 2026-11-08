@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-06T19:48:04+00:00",
+  "generatedAt": "2026-11-08T18:11:04+00:00",
   "ja": {
     "total": 668,
     "learned": 482,
@@ -401,17 +401,17 @@
       {
         "level": "N3",
         "total": 1814,
-        "learned": 1248
+        "learned": 1266
       },
       {
         "level": "N2",
         "total": 3207,
-        "learned": 520
+        "learned": 521
       },
       {
         "level": "N1",
         "total": 4043,
-        "learned": 290
+        "learned": 293
       }
     ]
   },
@@ -570,5 +570,5 @@
     ],
     "latestMinedAt": "2026-08-28"
   },
-  "studyMinutes": 6523
+  "studyMinutes": 6557
 }
