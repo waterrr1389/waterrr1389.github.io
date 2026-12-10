@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:02:04+00:00",
+  "generatedAt": "2026-12-10T14:05:24+00:00",
   "ja": {
     "total": 670,
     "learned": 482,
@@ -398,33 +398,33 @@
       {
         "level": "N4",
         "total": 753,
-        "learned": 489
+        "learned": 490
       },
       {
         "level": "N3",
         "total": 1814,
-        "learned": 1329
+        "learned": 1358
       },
       {
         "level": "N2",
         "total": 3207,
-        "learned": 523
+        "learned": 524
       },
       {
         "level": "N1",
         "total": 4043,
-        "learned": 297
+        "learned": 300
       }
     ]
   },
   "en": {
-    "total": 461,
-    "learned": 296,
+    "total": 460,
+    "learned": 295,
     "byShow": [
       {
         "show": "*",
-        "count": 461,
-        "learned": 296,
+        "count": 460,
+        "learned": 295,
         "episodes": []
       }
     ],
@@ -445,9 +445,9 @@
       },
       {
         "date": "2026-03-22",
-        "count": 108,
+        "count": 107,
         "shows": {
-          "*": 108
+          "*": 107
         }
       },
       {
@@ -558,5 +558,5 @@
     ],
     "latestMinedAt": "2026-08-28"
   },
-  "studyMinutes": 6820
+  "studyMinutes": 6857
 }
