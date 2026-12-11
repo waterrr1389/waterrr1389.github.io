@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T14:05:24+00:00",
+  "generatedAt": "2026-12-11T07:24:25+00:00",
   "ja": {
-    "total": 670,
+    "total": 671,
     "learned": 482,
     "byShow": [
       {
         "show": "*",
-        "count": 439,
+        "count": 440,
         "learned": 380,
         "episodes": []
       },
@@ -386,9 +386,16 @@
         "shows": {
           "[2025 Movie][Gekijouban Soushuuhen Girls Band Cry][BDRIP][1080P][01-02 Fin+SP]": 1
         }
+      },
+      {
+        "date": "2026-12-10",
+        "count": 1,
+        "shows": {
+          "*": 1
+        }
       }
     ],
-    "latestMinedAt": "2026-11-19",
+    "latestMinedAt": "2026-12-10",
     "jlptCoverage": [
       {
         "level": "N5",
@@ -398,7 +405,7 @@
       {
         "level": "N4",
         "total": 753,
-        "learned": 490
+        "learned": 491
       },
       {
         "level": "N3",
@@ -408,12 +415,12 @@
       {
         "level": "N2",
         "total": 3207,
-        "learned": 524
+        "learned": 526
       },
       {
         "level": "N1",
         "total": 4043,
-        "learned": 300
+        "learned": 307
       }
     ]
   },
@@ -558,5 +565,5 @@
     ],
     "latestMinedAt": "2026-08-28"
   },
-  "studyMinutes": 6857
+  "studyMinutes": 6864
 }
