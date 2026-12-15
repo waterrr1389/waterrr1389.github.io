@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T19:38:21+00:00",
+  "generatedAt": "2026-12-15T15:12:18+00:00",
   "ja": {
-    "total": 671,
+    "total": 683,
     "learned": 482,
     "byShow": [
       {
         "show": "*",
-        "count": 440,
+        "count": 452,
         "learned": 380,
         "episodes": []
       },
@@ -393,9 +393,16 @@
         "shows": {
           "*": 1
         }
+      },
+      {
+        "date": "2026-12-15",
+        "count": 12,
+        "shows": {
+          "*": 12
+        }
       }
     ],
-    "latestMinedAt": "2026-12-10",
+    "latestMinedAt": "2026-12-15",
     "jlptCoverage": [
       {
         "level": "N5",
@@ -410,7 +417,7 @@
       {
         "level": "N3",
         "total": 1814,
-        "learned": 1372
+        "learned": 1373
       },
       {
         "level": "N2",
@@ -565,5 +572,5 @@
     ],
     "latestMinedAt": "2026-08-28"
   },
-  "studyMinutes": 6899
+  "studyMinutes": 6923
 }
