@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T17:03:44+00:00",
+  "generatedAt": "2026-12-17T17:40:18+00:00",
   "ja": {
-    "total": 687,
-    "learned": 482,
+    "total": 700,
+    "learned": 497,
     "byShow": [
       {
         "show": "*",
@@ -57,20 +57,20 @@
         ]
       },
       {
+        "show": "Gekijouban Soushuuhen Girls Band Cry",
+        "count": 29,
+        "learned": 15,
+        "episodes": [
+          1
+        ]
+      },
+      {
         "show": "Oniichan ha Oshimai!",
         "count": 26,
         "learned": 1,
         "episodes": [
           1,
           2
-        ]
-      },
-      {
-        "show": "Gekijouban Soushuuhen Girls Band Cry",
-        "count": 16,
-        "learned": 0,
-        "episodes": [
-          1
         ]
       },
       {
@@ -408,9 +408,16 @@
         "shows": {
           "Gekijouban Soushuuhen Girls Band Cry": 16
         }
+      },
+      {
+        "date": "2026-12-17",
+        "count": 13,
+        "shows": {
+          "Gekijouban Soushuuhen Girls Band Cry": 13
+        }
       }
     ],
-    "latestMinedAt": "2026-12-15",
+    "latestMinedAt": "2026-12-17",
     "jlptCoverage": [
       {
         "level": "N5",
@@ -420,22 +427,22 @@
       {
         "level": "N4",
         "total": 753,
-        "learned": 492
+        "learned": 493
       },
       {
         "level": "N3",
         "total": 1814,
-        "learned": 1390
+        "learned": 1391
       },
       {
         "level": "N2",
         "total": 3207,
-        "learned": 528
+        "learned": 532
       },
       {
         "level": "N1",
         "total": 4043,
-        "learned": 309
+        "learned": 312
       }
     ]
   },
@@ -580,5 +587,5 @@
     ],
     "latestMinedAt": "2026-08-28"
   },
-  "studyMinutes": 6949
+  "studyMinutes": 6962
 }
