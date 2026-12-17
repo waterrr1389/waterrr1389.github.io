@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:26:49+00:00",
+  "generatedAt": "2026-12-17T18:29:06+00:00",
   "ja": {
     "total": 700,
     "learned": 497,
@@ -70,7 +70,7 @@
       },
       {
         "show": "Gekijouban Soushuuhen Girls Band Cry",
-        "count": 29,
+        "count": 30,
         "learned": 15,
         "episodes": [
           1
@@ -105,14 +105,6 @@
         "learned": 0,
         "episodes": [
           2
-        ]
-      },
-      {
-        "show": "[2025 Movie][Gekijouban Soushuuhen Girls Band Cry][BDRIP][1080P][01-02 Fin+SP]",
-        "count": 1,
-        "learned": 0,
-        "episodes": [
-          1
         ]
       }
     ],
@@ -414,7 +406,7 @@
         "date": "2026-11-19",
         "count": 1,
         "shows": {
-          "[2025 Movie][Gekijouban Soushuuhen Girls Band Cry][BDRIP][1080P][01-02 Fin+SP]": 1
+          "Gekijouban Soushuuhen Girls Band Cry": 1
         }
       },
       {
