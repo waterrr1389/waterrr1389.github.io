@@ -1,14 +1,42 @@
 {
-  "generatedAt": "2026-12-17T17:40:18+00:00",
+  "generatedAt": "2026-12-17T18:26:49+00:00",
   "ja": {
     "total": 700,
     "learned": 497,
     "byShow": [
       {
-        "show": "*",
-        "count": 440,
-        "learned": 380,
-        "episodes": []
+        "show": "BOCCHI THE ROCK!",
+        "count": 259,
+        "learned": 163,
+        "episodes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "show": "Karakai Jouzu no Takagi-san",
+        "count": 224,
+        "learned": 203,
+        "episodes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
       },
       {
         "show": "Sono Bisque Doll wa Koi wo Suru",
@@ -22,27 +50,11 @@
         ]
       },
       {
-        "show": "Karakai Jouzu no Takagi-san",
-        "count": 51,
-        "learned": 36,
+        "show": "Yuusha Kei ni Shosu Choubatsu Yuusha 9004-tai Keimu Kiroku",
+        "count": 46,
+        "learned": 45,
         "episodes": [
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "show": "BOCCHI THE ROCK!",
-        "count": 47,
-        "learned": 0,
-        "episodes": [
-          3,
-          6,
-          8,
-          9,
-          10,
-          11,
-          12
+          1
         ]
       },
       {
@@ -82,6 +94,12 @@
         ]
       },
       {
+        "show": "*",
+        "count": 9,
+        "learned": 5,
+        "episodes": []
+      },
+      {
         "show": "horemajo",
         "count": 1,
         "learned": 0,
@@ -103,105 +121,112 @@
         "date": "2026-04-02",
         "count": 90,
         "shows": {
-          "*": 90
+          "BOCCHI THE ROCK!": 89,
+          "*": 1
         }
       },
       {
         "date": "2026-04-03",
         "count": 1,
         "shows": {
-          "*": 1
+          "BOCCHI THE ROCK!": 1
         }
       },
       {
         "date": "2026-04-06",
         "count": 1,
         "shows": {
-          "*": 1
+          "BOCCHI THE ROCK!": 1
         }
       },
       {
         "date": "2026-04-08",
         "count": 76,
         "shows": {
-          "*": 76
+          "Karakai Jouzu no Takagi-san": 22,
+          "Yuusha Kei ni Shosu Choubatsu Yuusha 9004-tai Keimu Kiroku": 45,
+          "BOCCHI THE ROCK!": 9
         }
       },
       {
         "date": "2026-04-09",
         "count": 20,
         "shows": {
-          "*": 20
+          "Karakai Jouzu no Takagi-san": 19,
+          "Yuusha Kei ni Shosu Choubatsu Yuusha 9004-tai Keimu Kiroku": 1
         }
       },
       {
         "date": "2026-04-13",
         "count": 1,
         "shows": {
-          "*": 1
+          "Karakai Jouzu no Takagi-san": 1
         }
       },
       {
         "date": "2026-04-14",
         "count": 1,
         "shows": {
-          "*": 1
+          "Karakai Jouzu no Takagi-san": 1
         }
       },
       {
         "date": "2026-04-16",
         "count": 42,
         "shows": {
-          "*": 42
+          "BOCCHI THE ROCK!": 42
         }
       },
       {
         "date": "2026-04-23",
         "count": 6,
         "shows": {
-          "*": 6
+          "Karakai Jouzu no Takagi-san": 6
         }
       },
       {
         "date": "2026-04-24",
         "count": 49,
         "shows": {
-          "*": 49
+          "BOCCHI THE ROCK!": 25,
+          "Karakai Jouzu no Takagi-san": 24
         }
       },
       {
         "date": "2026-04-29",
         "count": 41,
         "shows": {
-          "*": 41
+          "Karakai Jouzu no Takagi-san": 40,
+          "*": 1
         }
       },
       {
         "date": "2026-05-01",
         "count": 20,
         "shows": {
-          "*": 20
+          "Karakai Jouzu no Takagi-san": 20
         }
       },
       {
         "date": "2026-05-02",
         "count": 5,
         "shows": {
-          "*": 5
+          "Karakai Jouzu no Takagi-san": 5
         }
       },
       {
         "date": "2026-05-08",
         "count": 14,
         "shows": {
-          "*": 14
+          "Karakai Jouzu no Takagi-san": 14
         }
       },
       {
         "date": "2026-05-21",
         "count": 20,
         "shows": {
-          "*": 20
+          "*": 1,
+          "Karakai Jouzu no Takagi-san": 19
         }
       },
       {
@@ -215,8 +240,7 @@
         "date": "2026-07-05",
         "count": 19,
         "shows": {
-          "Karakai Jouzu no Takagi-san": 17,
-          "*": 2
+          "Karakai Jouzu no Takagi-san": 19
         }
       },
       {
@@ -341,8 +365,7 @@
         "count": 25,
         "shows": {
           "Oniichan ha Oshimai!": 1,
-          "BOCCHI THE ROCK!": 4,
-          "*": 20
+          "BOCCHI THE ROCK!": 24
         }
       },
       {
@@ -356,8 +379,7 @@
         "date": "2026-10-22",
         "count": 37,
         "shows": {
-          "*": 25,
-          "BOCCHI THE ROCK!": 12
+          "BOCCHI THE ROCK!": 37
         }
       },
       {
@@ -451,10 +473,44 @@
     "learned": 295,
     "byShow": [
       {
+        "show": "Modern Family S01",
+        "count": 225,
+        "learned": 68,
+        "episodes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "show": "Sherlock S02",
+        "count": 111,
+        "learned": 109,
+        "episodes": [
+          1,
+          2
+        ]
+      },
+      {
         "show": "*",
-        "count": 460,
-        "learned": 295,
+        "count": 87,
+        "learned": 82,
         "episodes": []
+      },
+      {
+        "show": "Sherlock S01",
+        "count": 37,
+        "learned": 36,
+        "episodes": [
+          0
+        ]
       }
     ],
     "byDay": [
@@ -469,14 +525,16 @@
         "date": "2026-03-16",
         "count": 4,
         "shows": {
-          "*": 4
+          "Sherlock S02": 3,
+          "Modern Family S01": 1
         }
       },
       {
         "date": "2026-03-22",
         "count": 107,
         "shows": {
-          "*": 107
+          "Sherlock S02": 105,
+          "*": 2
         }
       },
       {
@@ -490,14 +548,14 @@
         "date": "2026-03-24",
         "count": 13,
         "shows": {
-          "*": 13
+          "Modern Family S01": 13
         }
       },
       {
         "date": "2026-03-25",
         "count": 10,
         "shows": {
-          "*": 10
+          "Modern Family S01": 10
         }
       },
       {
@@ -511,35 +569,44 @@
         "date": "2026-03-28",
         "count": 41,
         "shows": {
-          "*": 41
+          "*": 20,
+          "Modern Family S01": 21
         }
       },
       {
         "date": "2026-03-29",
         "count": 40,
         "shows": {
-          "*": 40
+          "*": 26,
+          "Sherlock S02": 2,
+          "Sherlock S01": 10,
+          "Modern Family S01": 2
         }
       },
       {
         "date": "2026-03-30",
         "count": 9,
         "shows": {
-          "*": 9
+          "Sherlock S01": 8,
+          "*": 1
         }
       },
       {
         "date": "2026-04-05",
         "count": 41,
         "shows": {
-          "*": 41
+          "Sherlock S01": 15,
+          "*": 25,
+          "Sherlock S02": 1
         }
       },
       {
         "date": "2026-04-07",
         "count": 18,
         "shows": {
-          "*": 18
+          "Modern Family S01": 13,
+          "Sherlock S01": 4,
+          "*": 1
         }
       },
       {
@@ -553,21 +620,22 @@
         "date": "2026-04-20",
         "count": 14,
         "shows": {
-          "*": 14
+          "Modern Family S01": 14
         }
       },
       {
         "date": "2026-04-22",
         "count": 126,
         "shows": {
-          "*": 126
+          "Modern Family S01": 124,
+          "*": 2
         }
       },
       {
         "date": "2026-06-04",
         "count": 27,
         "shows": {
-          "*": 27
+          "Modern Family S01": 27
         }
       },
       {
